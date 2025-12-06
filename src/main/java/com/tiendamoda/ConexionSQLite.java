@@ -1,4 +1,4 @@
-package com.tiendamoda.servlets;
+package com.tiendamoda;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
